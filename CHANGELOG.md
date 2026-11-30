@@ -60,7 +60,7 @@ Pureos allows you to create custom system prompts and save them as "Personas." Y
 
 ### 🔗 Ready to experience pure AI?
 
-[![Get Assistant](https://img.shields.io/badge/🛡️_GET_ASSISTANT-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/LYmLN5LMcn2qbwxKB)
+[![Get Assistant](https://img.shields.io/badge/🛡️_GET_ASSISTANT-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/fcKfWdIVZ67pasiNH)
 
 </div>
 
@@ -80,7 +80,7 @@ The app uses **Tauri** (a Rust-based framework) instead of Electron. This means 
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/LYmLN5LMcn2qbwxKB)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/fcKfWdIVZ67pasiNH)
 
 </div>
 
@@ -133,7 +133,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start your private AI journey today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/LYmLN5LMcn2qbwxKB)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/fcKfWdIVZ67pasiNH)
 
 <sub>Crafted with precision and ❤️ by the Pureos Ai Assistant community</sub>
 
